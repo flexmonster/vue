@@ -1,13 +1,26 @@
 {
     "name": "@flexmonster/vue",
     "version": "3.0.0-preview.4.1",
-    "license": "https://www.flexmonster.com/software-license-agreement/",
+    "description": "Vue wrapper for Flexmonster Pivot 3.0",
+    "keywords": [
+        "vue",
+        "flexmonster",
+        "pivot-table",
+        "pivot",
+        "charts",
+        "data-visualization",
+        "client-component"
+    ],
     "homepage": "https://prerelease.flexmonster.com/",
-    "description": "Vue wrapper for Flexmonster Pivot",
+    "bugs": {
+        "url": "https://flexmonster.com/technical-support/"
+    },
+    "license": "SEE LICENSE IN LICENSE",
     "author": {
         "name": "Flexmonster",
         "email": "help@flexmonster.com"
     },
+    "repository": "https://github.com/flexmonster/vue",
     "type": "module",
     "files": [
         "dist"
@@ -29,7 +42,6 @@
         "build": "vite build --mode lib",
         "build:dev": "vite build"
     },
-    "repository": "https://github.com/flexmonster/vue",
     "peerDependencies": {
         "@flexmonster/js": "3.0.0-preview.4.1",
         "vue": "^3.5.0"
