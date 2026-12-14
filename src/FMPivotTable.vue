@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { computed, inject, ref, shallowRef, markRaw, onMounted, onUnmounted } from 'vue'
-import { PivotTable, type IFMPivotTable, type IFMPivotTableOptionsInputParams, type StateInputParams } from '@flexmonster/js'
+import { PivotTable, type IFMPivotTable, type IFMPivotTableOptionsInputParams, type IFMStateInputParams } from '@flexmonster/js'
 import { FMStateContext } from './FMStateContext'
 
 interface Props {
-  state?: StateInputParams
+  state?: IFMStateInputParams
   options?: IFMPivotTableOptionsInputParams
   name?: string
 }
