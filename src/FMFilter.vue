@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { computed, inject, ref, shallowRef, markRaw, onMounted, onUnmounted } from 'vue'
-import { Filter, type IFMFilter, type IFilterOptionsInputParams, type StateInputParams } from '@flexmonster/js'
+import { Filter, type IFMFilter, type IFMFilterOptionsInputParams, type IFMStateInputParams } from '@flexmonster/js'
 import { FMStateContext } from './FMStateContext'
 
 interface Props {
-  state?: StateInputParams
-  options?: IFilterOptionsInputParams
+  state?: IFMStateInputParams
+  options?: IFMFilterOptionsInputParams
   fieldName?: string
 }
 

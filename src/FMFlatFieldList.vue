@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { computed, inject, ref, shallowRef, markRaw, onMounted, onUnmounted } from 'vue'
-import { FlatFieldList, type IFMFlatFieldList, type IFMFlatFieldListOptionsInputParams, type StateInputParams } from '@flexmonster/js'
+import { FlatFieldList, type IFMFlatFieldList, type IFMFlatFieldListOptionsInputParams, type IFMStateInputParams } from '@flexmonster/js'
 import { FMStateContext } from './FMStateContext'
 
 interface Props {
-  state?: StateInputParams
+  state?: IFMStateInputParams
   options?: IFMFlatFieldListOptionsInputParams
 }
 

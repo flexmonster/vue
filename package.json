@@ -1,6 +1,5 @@
 {
     "name": "@flexmonster/vue",
-    "version": "3.0.0-preview.4.1",
     "description": "Vue wrapper for Flexmonster Pivot 3.0",
     "keywords": [
         "vue",
@@ -11,6 +10,7 @@
         "data-visualization",
         "client-component"
     ],
+    "version": "3.0.0-alpha.1.2",
     "homepage": "https://prerelease.flexmonster.com/",
     "bugs": {
         "url": "https://flexmonster.com/technical-support/"
@@ -42,8 +42,10 @@
         "build": "vite build --mode lib",
         "build:dev": "vite build"
     },
+    "dependencies": {
+        "@flexmonster/js": "3.0.0-alpha.1.2"
+    },
     "peerDependencies": {
-        "@flexmonster/js": "3.0.0-preview.4.1",
         "vue": "^3.5.0"
     },
     "devDependencies": {
